@@ -50,7 +50,7 @@ This chart shows which continents have historically dominated the FIFA World Cup
 
 ![Continent Analysis](images/continente.png)
 
-📌 **Insight:**  
+**Insight:**  
 European teams dominate in total titles, while South America remains highly competitive, showing a strong historical rivalry between the two continents.
 
 ---
@@ -60,7 +60,7 @@ This visualization highlights the most successful national teams in World Cup hi
 
 ![Most Wins](images/mais-vitorias.png)
 
-📌 **Insight:**  
+**Insight:**  
 A small group of teams concentrates most victories, indicating a historical dominance and consistency among elite national squads.
 
 ---
@@ -70,7 +70,7 @@ This chart compares the average number of goals scored across different stages o
 
 ![Goals per Stage](images/media-gols.png)
 
-📌 **Insight:**  
+**Insight:**  
 The third-place match has the highest average number of goals (3.84), suggesting more open and offensive gameplay compared to the final, which tends to be more strategic.
 
 ---
@@ -80,7 +80,7 @@ This chart analyzes team performance based on win rates.
 
 ![Win Rate](images/taxa-vitoria.png)
 
-📌 **Insight:**  
+**Insight:**  
 Higher win rates are concentrated among traditionally strong teams, reinforcing the impact of consistency and experience in long-term tournament success.
 
 ---
